@@ -1,0 +1,239 @@
+{
+ "character": "L-Soul",
+ "version": "2.1",
+ "lastUpdated": "2026-06-08",
+ "spriteStyle": "neon-green outline, transparent background, black bg on jpegs",
+ "animations": {
+   "idle": {
+     "key": "anim_idle",
+     "folder": "assets/sprites/L-soul/Idle/",
+     "frames": ["frame_000", "frame_001", "frame_002", "frame_003", "frame_004"],
+     "frameRate": 8,
+     "loop": true,
+     "trigger": "Player is on the ground and velocity X is below run threshold",
+     "sfx": null
+   },
+   "walk_run": {
+     "key": "anim_walk_run",
+     "folder": "assets/sprites/L-soul/move_forward/",
+     "frames": ["frame_01_standing", "frame_02_liftoff", "frame_03_intheair", "frame_04_moving", "frame_05_fall", "frame_06_land"],
+     "frameRate": 12,
+     "loop": false,
+     "trigger": "Player presses a horizontal movement key while on the ground",
+     "sfx": { "file": "assets/audio/sfx/snd_step2.ogg", "triggerFrame": "frame_03_intheair" }
+   },
+   "jump_neutral": {
+     "key": "anim_jump_neutral",
+     "folder": "assets/sprites/L-soul/jump/jump up/",
+     "frames": ["jump_up_01", "jump_up_02", "jump_up_03", "jump_up_04"],
+     "frameRate": 12,
+     "loop": false,
+     "trigger": "W / Up pressed, no horizontal movement, on ground or first jump",
+     "sfx": { "file": "assets/audio/sfx/jump.ogg", "triggerFrame": 0 }
+   },
+   "jump_movement": {
+     "key": "anim_jump_move",
+     "folder": "assets/sprites/L-soul/jump/jump+movement/",
+     "frames": ["jump_up_01", "jump_up_02", "jump_up_04", "jump_up_05", "jump_up_06"],
+     "frameRate": 12,
+     "loop": false,
+     "trigger": "W / Up pressed while moving horizontally",
+     "sfx": { "file": "assets/audio/sfx/jump.ogg", "triggerFrame": 0 }
+   },
+   "double_jump": {
+     "key": "anim_double_jump",
+     "folder": "assets/sprites/L-soul/jump/jump up/",
+     "frames": ["jump_up_01", "jump_up_02", "jump_up_03", "jump_up_04"],
+     "frameRate": 16,
+     "loop": false,
+     "trigger": "W / Up pressed while already airborne (second jump)",
+     "sfx": { "file": "assets/audio/sfx/double_jump.ogg", "triggerFrame": 0 }
+   },
+   "somersault": {
+     "key": "anim_somersault",
+     "folder": "assets/sprites/L-soul/jump/somersault/",
+     "frames": ["somersault_1", "somersault_2"],
+     "frameRate": 28,
+     "loop": false,
+     "trigger": "Third jump (MAX_JUMPS)",
+     "sfx": { "file": "assets/audio/sfx/double_jump.ogg", "triggerFrame": 0 }
+   },
+   "fall": {
+     "key": "anim_fall",
+     "folder": "assets/sprites/L-soul/jump/jump_fall/",
+     "frames": ["jump_fall_01", "jump_fall_02", "jump_fall_03"],
+     "frameRate": 10,
+     "loop": true,
+     "trigger": "velocity Y > 0 and not on ground",
+     "sfx": { "file": "assets/audio/sfx/JumpLand.ogg", "triggerFrame": "on_ground_contact" }
+   },
+   "dash": {
+     "key": "anim_dash",
+     "folder": "assets/sprites/L-soul/dash/",
+     "frames": ["dash_000", "dash_001", "dash_002", "dash_003"],
+     "frameRate": 18,
+     "loop": false,
+     "trigger": "Space pressed, on ground or in air",
+     "sfx": { "file": "assets/audio/sfx/Dash.wav", "triggerFrame": 0 }
+   },
+   "flash_step": {
+     "key": "anim_flash_step",
+     "folder": "assets/sprites/L-soul/flash_step/",
+     "frames": ["frame_0", "frame_01", "frame_02", "frame_03", "frame_04", "frame_05"],
+     "frameRate": 20,
+     "loop": false,
+     "trigger": "B + directional input",
+     "sfx": { "file": "assets/audio/sfx/Dash.wav", "volume": 0.35, "triggerFrame": 0 }
+   },
+   "fly_idle": {
+     "key": "anim_fly_idle",
+     "folder": "assets/sprites/L-soul/fly/fly_idle/",
+     "frames": ["fly_idle_01", "fly_idle_02"],
+     "frameRate": 4,
+     "loop": true,
+     "trigger": "Shift held, airborne, no directional input",
+     "sfx": { "file": "assets/audio/sfx/Dash.wav", "volume": 0.15, "loop": true, "notes": "Placeholder ambient hum" }
+   },
+   "fly_fast": {
+     "key": "anim_fly_fast",
+     "folder": "assets/sprites/L-soul/fly/",
+     "frames": ["fly_fast_01", "fly_fast_02", "fly_fast_03", "fly_fast_04", "fly_fast_05"],
+     "frameRate": 14,
+     "loop": true,
+     "trigger": "Shift held + directional input while airborne",
+     "sfx": { "file": "assets/audio/sfx/Dash.wav", "volume": 0.25, "notes": "Placeholder fly whoosh" }
+   },
+   "wall_grab": {
+     "key": "anim_wall_grab",
+     "folder": "assets/sprites/L-soul/wall_jump/",
+     "frames": ["wall_grab_01"],
+     "frameRate": 1,
+     "loop": false,
+     "holdOnLastFrame": true,
+     "trigger": "Player contacts a wall while airborne",
+     "sfx": null
+   },
+   "wall_slide": {
+     "key": "anim_wall_slide",
+     "folder": "assets/sprites/L-soul/wall_jump/",
+     "frames": ["wall_slide_01"],
+     "frameRate": 1,
+     "loop": true,
+     "trigger": "Player sliding down wall",
+     "sfx": { "file": "assets/audio/sfx/JumpLand.ogg", "volume": 0.2, "notes": "Placeholder friction scrape" }
+   },
+   "wall_jump": {
+     "key": "anim_wall_jump",
+     "folder": "assets/sprites/L-soul/wall_jump/",
+     "frames": ["wall_jump_01", "wall_jump_02_jump"],
+     "frameRate": 14,
+     "loop": false,
+     "trigger": "W / Up pressed while in wall_grab state",
+     "sfx": { "file": "assets/audio/sfx/jump.ogg", "triggerFrame": 0 }
+   },
+   "guard": {
+     "key": "anim_guard",
+     "folder": "assets/sprites/L-soul/guard/",
+     "frames": ["guard_01"],
+     "frameRate": 1,
+     "loop": false,
+     "holdOnLastFrame": true,
+     "trigger": "B pressed while NOT dashing",
+     "sfx": { "file": "assets/audio/sfx/JumpLand.ogg", "volume": 0.3, "notes": "Placeholder shield thud" }
+   },
+   "guard_break": {
+     "key": "anim_guard_break",
+     "folder": "assets/sprites/L-soul/guard/",
+     "frames": ["guard_break_01", "guard_break_02", "guard_break_03", "guard_break_04", "guard_break_05_recovery"],
+     "frameRate": 10,
+     "loop": false,
+     "trigger": "Guard is broken by enemy hit",
+     "sfx": { "file": "assets/audio/sfx/BlastHit.ogg", "volume": 0.4, "notes": "Placeholder guard break impact" }
+   },
+   "hurt": {
+     "key": "anim_hurt",
+     "folder": "assets/sprites/L-soul/hurt/",
+     "frames": ["hurt1", "hurt2", "hurt3_recover"],
+     "frameRate": 10,
+     "loop": false,
+     "trigger": "Player receives damage",
+     "sfx": { "file": "assets/audio/sfx/PlayerHurt.ogg", "volume": 0.55, "triggerFrame": 0 }
+   },
+   "attacks": {
+     "v_attack": {
+       "key": "anim_v_attack",
+       "folder": "assets/sprites/L-soul/attack/attack_combo/",
+       "frameRate": 16,
+       "loop": false,
+       "trigger": "V pressed on ground",
+       "sfx": { "file": "assets/audio/sfx/JumpLand.ogg", "volume": 0.3, "triggerFrame": "per_hit", "notes": "Placeholder punch/kick impact" }
+     },
+     "air_energy_blast": {
+       "key": "anim_air_energy_blast",
+       "folder": "assets/sprites/L-soul/attack/air_attacks/energy_blast_air/",
+       "frames": ["b01", "b02", "b03_fire", "b04_blast_projectile"],
+       "frameRate": 12,
+       "loop": false,
+       "trigger": "V pressed while airborne",
+       "sfx": { "file": "assets/audio/sfx/EnemyShot.ogg", "volume": 0.4, "triggerFrame": 2 }
+     },
+     "ice_blast": {
+       "key": "anim_ice_blast",
+       "folder": "assets/sprites/L-soul/attack/ice_blast/",
+       "frameCount": 9,
+       "frameRate": 14,
+       "loop": false,
+       "trigger": "C pressed",
+       "sfx": { "file": "assets/audio/sfx/BlastHit.ogg", "volume": 0.4, "triggerFrame": 3, "notes": "Placeholder ice shatter" }
+     },
+     "ice_floor_attack": {
+       "key": "anim_ice_floor",
+       "folder": "assets/sprites/L-soul/attack/ice_floor_attack/",
+       "frameCount": 4,
+       "frameRate": 12,
+       "loop": false,
+       "trigger": "G pressed",
+       "sfx": { "file": "assets/audio/sfx/BlastHit.ogg", "volume": 0.35, "notes": "Placeholder ice crack" }
+     },
+     "special_energy_attack": {
+       "folder": "assets/sprites/L-soul/attack/energy_blast/",
+       "stages": {
+         "charge": {
+           "folder": "1.charge/",
+           "frames": ["special_blast_attack_01", "special_blast_attack_02", "special_blast_attack_03"],
+           "frameRate": 8,
+           "loop": true,
+           "trigger": "C held",
+           "sfx": { "file": "assets/audio/sfx/Dash.wav", "volume": 0.2, "notes": "Placeholder energy hum loop" }
+         },
+         "fire": {
+           "folder": "2.fire/",
+           "frames": ["special_blast_attack_04", "special_blast_attack_05", "special_blast_attack_06"],
+           "frameRate": 14,
+           "loop": false,
+           "trigger": "C released after charge",
+           "sfx": { "file": "assets/audio/sfx/EnemyShot.ogg", "volume": 0.45, "notes": "Placeholder beam fire" }
+         },
+         "projectile": {
+           "folder": "special_blast_projectile_animation/",
+           "frames": ["special_blast_attack_projectile_01", "special_blast_attack_projectile_02", "special_blast_attack_projectile_03", "special_blast_attack_projectile_04"],
+           "frameRate": 16,
+           "loop": true
+         }
+       }
+     }
+   }
+ },
+ "statePriority": [
+   "hurt", "guard_break", "wall_grab", "wall_jump", "dash_guard", "dash_punch", 
+   "forward_attack", "v_attack", "air_energy_blast", "ice_blast", "ice_floor_attack", 
+   "special_energy_attack", "guard", "flash_step", "dash", "double_jump", 
+   "jump_movement", "jump_neutral", "fall", "fly_fast", "fly_idle", "walk_run", "idle"
+ ],
+ "missingSprites": {},
+ "vfxNotes": {
+   "flash_step": "Phaser postFX pipeline: ghost duplicates at 30% alpha + directional motion blur + full-screen flash frame 0",
+   "fly_fast": "Cyan particle trail emitter attached to feet",
+   "air_energy_blast": "Golden radial glow shader on player sprite during charge frames"
+ }
+}

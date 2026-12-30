@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <title>Into The Darkness Demo 2026</title>
+    <link rel="icon" href="data:," />
+    <style>
+      :root {
+        --void: #030206;
+        --ember: #ff4d16;
+        --blood: #7b0f12;
+        --bone: #f4dcc0;
+      }
+
+      html,
+      body {
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: var(--void);
+        font-family: Georgia, "Times New Roman", serif;
+      }
+
+      #game {
+        width: 100vw;
+        height: 100vh;
+        image-rendering: pixelated;
+      }
+
+      canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+
+      .font-preload {
+        position: fixed;
+        inset: auto auto -100px -100px;
+        opacity: 0;
+        pointer-events: none;
+        font-family: Georgia, "Times New Roman", serif;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="font-preload">Into Darkness</div>
+    <div id="game"></div>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.90.0/dist/phaser.min.js"></script>
+    <script src="src/game.js?v=20261230e"></script>
+  </body>
+</html>

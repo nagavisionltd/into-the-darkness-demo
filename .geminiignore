@@ -1,0 +1,15 @@
+# Assets
+assets/audio/
+assets/images/
+assets/sprites/
+assets/tilesets/
+assets/world-modeling/
+
+# Logs and system
+*.log
+*.txt
+.DS_Store
+.codex/
+node_modules/
+package-lock.json
+pnpm-lock.yaml

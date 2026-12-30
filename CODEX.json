@@ -1,0 +1,56 @@
+{
+  "_note": "Master context file. Read this + game_asset_paths.json before touching game.js. Last updated: 2026-06-09.",
+  "project": {
+    "name": "Into The Darkness Demo 2026",
+    "root": "/Users/nagavision/Documents/NAGAXGAMES/PHASER_GAMES/Into_The_Darkness_Demo_2026",
+    "server": "python3 -m http.server 8012",
+    "url": "http://127.0.0.1:8012/",
+    "entryHtml": "index.html",
+    "mainScript": "src/game.js",
+    "engine": "Phaser 3 (CDN, no bundler)",
+    "resolution": "1280x720",
+    "targetFPS": 60
+  },
+  "rules": [
+    "Never invent asset paths — validate against game_asset_paths.json.",
+    "Every load.image() key must exactly match ts.name in the corresponding TMJ.",
+    "Do not rewrite movement or combat systems.",
+    "Prefer extending existing systems over rewriting.",
+    "Read project_status.json before making gameplay changes.",
+    "Cap placeholder audio volumes at 0.45 max."
+  ],
+  "important_files": [
+    "game_asset_paths.json  ← tileset key↔file↔ts.name registry (READ FIRST for any tilemap work)",
+    "project_status.json   ← implemented/partial/planned feature list",
+    "audio_manifest.json   ← all music and SFX paths + status",
+    "l-soul-animations.json ← full animation spec for L-Soul"
+  ],
+  "architecture": {
+    "scenes": [
+      { "key": "BootScene",     "role": "Preloads ALL assets. Keys must match TMJ ts.name exactly." },
+      { "key": "TitleScene",    "role": "Title screen, logo, music, Play button." },
+      { "key": "LevelOneScene", "role": "All gameplay. Uses auto-match: ts.name → texture key via fixTilesetTexture." }
+    ],
+    "key_functions": [
+      "fixTilesetTexture(scene, key, tileW, tileH) — pads textures to tile-size multiples via canvas",
+      "LEVEL_SEQUENCE — array driving which TMJ loads, indexed by currentLevelIndex"
+    ]
+  },
+  "constants": {
+    "ASSET_PREFIX": "assets/",
+    "LEVEL_SEQUENCE": ["city_roofs","city_part2","slug_1","dark_forest","demonrealm_map","space_bridge","gunstar_spaceship"],
+    "LORD_SOUL_HEIGHT": 280,
+    "RUN_SPEED": 560,
+    "MAX_JUMPS": 3,
+    "DASH_SPEED": 1450,
+    "FLASH_STEP_SPEED": 2050,
+    "FLY_MAX_SPEED": 2200,
+    "COMBO_WINDOW_MS": 720,
+    "ENERGY_FULL_CHARGE_MS": 1200
+  },
+  "controls": {
+    "move": "A/D or arrows", "jump": "W/Up (triple)", "dash": "Space",
+    "flash_step": "B + direction", "guard": "hold B (grounded)",
+    "attack": "V (combo)", "charge": "hold C", "fly": "hold Shift (airborne)"
+  }
+}

@@ -1,0 +1,466 @@
+Into darkness assets list
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex
+assets				l-soul-animations.json
+audio_manifest.json		l-soul-animations.md
+AUDIO_MANIFEST.md		NAGA_GAME_DESIGN_TIPS.txt
+CODEX.json			package.json
+HANDOVER_2026-05-31.md		src
+index copy.html			test_assets.html
+index.html
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets:
+audio					into_the_darkness_clean_artwork.png
+background.png				into_the_darkness_logo_transparent.png
+images					sprites
+into_darkness_cover_new.png		tilemaps
+into_darkness_cover_plain.png		tilesets
+into_darkness_cover.png			wall_jump_02.psd
+into_the_darkness_background.png	world-modeling
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/audio:
+music	sfx
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/audio/music:
+Original_Sountrack
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/audio/music/Original_Sountrack:
+Boss_Theme_Music.ogg			musictest.html
+IntoDarkness_ThemeSong_Moonlit_Gate.mp3	Story_Cutscenes
+Levels
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/audio/music/Original_Sountrack/Levels:
+DarkForestLevel.ogg		Level2_DarkForgottenRuins.mp3
+Level1_Dark_City.ogg		Level3_DarkNeonShadows.mp3
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/audio/music/Original_Sountrack/Story_Cutscenes:
+Echoes_in_the_Obsidian_Hall.mp3	HappyEndingTheme.mp3
+Epic Ai Music by Soul.mp3	Nebula_Overture.mp3
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/audio/sfx:
+BlastHit.ogg		EnemyDeath.ogg		snd_boss_laser.ogg
+BossDeath.ogg		EnemyShot.ogg		snd_landing.ogg
+BossIntro.ogg		GameOver.ogg		snd_missil.ogg
+DangerWarning.ogg	jump.ogg		snd_small_rifle.ogg
+Dash.wav		JumpLand.ogg		snd_snap.ogg
+door_switch.wav		PlayerHurt.ogg		snd_step2.ogg
+double_jump.ogg		select.ogg
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/images:
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites:
+Enemies	L-soul
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies:
+alien-flying-enemy
+alien-walking-enemy
+Bio-mutant_attack_animation_frames_202606020930.jpeg
+Bio-mutant_walk_dash_animation_202606020929.jpeg
+Bio-mutant_walk_dash_animation_202606020930.jpeg
+boss1.png
+cyborg
+demon_grunt
+monsters
+monsters.jpeg
+robot_spider
+robotboss.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/alien-flying-enemy:
+alien-enemy-flying.ase	PSD
+GIFS			sprites
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/alien-flying-enemy/GIFS:
+alien-enemy-2-flying-preview.gif	alien-enemy-2-flying.gif
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/alien-flying-enemy/PSD:
+alien-enemy-2-flying.psd
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/alien-flying-enemy/sprites:
+alien-enemy-flying1.png	alien-enemy-flying4.png	alien-enemy-flying7.png
+alien-enemy-flying2.png	alien-enemy-flying5.png	alien-enemy-flying8.png
+alien-enemy-flying3.png	alien-enemy-flying6.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/alien-walking-enemy:
+GIFS	PNG	PSD
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/alien-walking-enemy/GIFS:
+alien-enemy-idle-CLEAR.gif	alien-enemy-walk-CLEAR.gif
+alien-enemy-idle.gif		alien-enemy-walk.gif
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/alien-walking-enemy/PNG:
+alien-enemy-idle_frames.zip	alien-enemy-walk.png
+alien-enemy-idle.png		idle
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/alien-walking-enemy/PNG/idle:
+sprite_001.png	sprite_002.png	sprite_003.png	sprite_004.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/alien-walking-enemy/PSD:
+alien-enemy-idle.psd	alien-enemy-walk.psd
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/cyborg:
+attack				mid-range-special-attack.png
+hurt				run
+idle
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/cyborg/attack:
+melee_01_left_punch.png		melee_04_kick.png
+melee_02_right_punch.png	shield_attack.png
+melee_03_uppercut.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/cyborg/hurt:
+death.png	hurt1.png	hurt2.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/cyborg/idle:
+sprite_001.png	sprite_002.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/cyborg/run:
+sprite_004.png	sprite_005.png	sprite_006.png	sprite_007.png	sprite_008.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/demon_grunt:
+attack		idle.png	walk
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/demon_grunt/attack:
+barge_attack	hammer_attack	melee_attack
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/demon_grunt/attack/barge_attack:
+barge_01.png	barge_02.png	barge_03.png	barge_04.png	barge_05.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/demon_grunt/attack/hammer_attack:
+hammer_hit_01.png	hammer_hit_03.png
+hammer_hit_02.png	hammer_hit_04.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/demon_grunt/attack/melee_attack:
+melee_01.png	melee_02.png	melee_03.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/demon_grunt/walk:
+walk_01.png	walk_02.png	walk_03.png	walk_04.png	walk_05.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/monsters:
+frame_000.png		frame_016.png		frame_032.png
+frame_001.png		frame_017.png		frame_033.png
+frame_002.png		frame_018.png		frame_034.png
+frame_003.png		frame_019.png		frame_035.png
+frame_004.png		frame_020.png		frame_036.png
+frame_005.png		frame_021.png		frame_037.png
+frame_006.png		frame_022.png		frame_038.png
+frame_007.png		frame_023.png		frame_039.png
+frame_008.png		frame_024.png		frame_040.png
+frame_009.png		frame_025.png		frame_041.png
+frame_010.png		frame_026.png		frame_042.png
+frame_011.png		frame_027.png		frame_043.png
+frame_012.png		frame_028.png		frame_044.png
+frame_013.png		frame_029.png		sprites_selected (2)
+frame_014.png		frame_030.png
+frame_015.png		frame_031.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/monsters/sprites_selected (2):
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/robot_spider:
+hurt		idle_02.png	idle.png	shoot
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/robot_spider/hurt:
+hurt_01.png	hurt_02.png	hurt_03.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/Enemies/robot_spider/shoot:
+shoot_01.png	shoot_02.png	shoot_03.png	shoot_04.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul:
+attack
+bryan_fury_style_combo.png
+capcom_punch_combo.png
+Character_energy_blast_attack_an…_202606021054.jpeg
+crouch.png
+dash
+dodge
+flash_step
+fly
+forward.png
+guard
+hover
+hurt
+Idle
+jump
+move_forward
+somersault
+wall_jump
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/attack:
+air_attacks		energy_blast		ice_blast
+attack_combo		energy_blast_one_hand	ice_floor_attack
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/attack/air_attacks:
+energy_blast_air	punch_air
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/attack/air_attacks/energy_blast_air:
+b01.png				b03_fire.png
+b02.png				b04_blast_projectile.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/attack/air_attacks/punch_air:
+air_hurt.png		air_punch_hit1_2.png	air_punch_hit2_2.png
+air_punch_hit1_1.png	air_punch_hit2_1.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/attack/attack_combo:
+hit1_jab1.png		hit2_1.png		hit4_melee7_01.png
+hit1_jab2.png		hit2_2.png		hit4_melee7_02.png
+hit1_jab3.png		hit3_1.png		hit4_melee7_03.png
+hit1_jab4.png		hit3_2.png		hit4_melee7_04.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/attack/energy_blast:
+1.charge				3.cooldown
+2.fire					special_blast_projectile_animation
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/attack/energy_blast/1.charge:
+special_blast_attack_01.png	special_blast_attack_03.png
+special_blast_attack_02.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/attack/energy_blast/2.fire:
+special_blast_attack_04.png	special_blast_attack_06.png
+special_blast_attack_05.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/attack/energy_blast/3.cooldown:
+special_blast_attack_07.png	special_blast_attack_08.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/attack/energy_blast/special_blast_projectile_animation:
+special_blast_attack_projectile_01.png	special_blast_attack_projectile_03.png
+special_blast_attack_projectile_02.png	special_blast_attack_projectile_04.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/attack/energy_blast_one_hand:
+1hb_01.png	1hb_02.png	1hb_03.png	1hb_04.png	1hb_05.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/attack/ice_blast:
+ice_blast_01.png			ice_blast_07.png
+ice_blast_02.png			ice_blast_08.png
+ice_blast_03.png			ice_blast_09.png
+ice_blast_04.png			ice_blast_10_projectile.png
+ice_blast_05.png			ice_blast_11_projectile_impact.png
+ice_blast_06.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/attack/ice_floor_attack:
+ice_slide_01.png			ice_slide_04.png
+ice_slide_02.png			ice_slide_05_projectile.png
+ice_slide_03.png			ice_slide_06_explosion_impact.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/dash:
+dash_000.png	dash_001.png	dash_002.png	dash_003.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/dodge:
+frame_001.png	frame_002.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/flash_step:
+frame_0.png	frame_02.png	frame_04.png
+frame_01.png	frame_03.png	frame_05.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/fly:
+fly_air_hurt.png	fly_fast_03.png		fly_idle
+fly_down.png		fly_fast_04.png		fly_up.png
+fly_fast_01.png		fly_fast_05.png
+fly_fast_02.png		fly_forward.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/fly/fly_idle:
+fly_idle_01.png	fly_idle_02.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/guard:
+guard_01.png			guard_break_03.png
+guard_break_01.png		guard_break_04.png
+guard_break_02.png		guard_break_05_recovery.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/hover:
+hover_01.png	hover_03.png	hover_05.png
+hover_02.png	hover_04.png	hover_06.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/hurt:
+hurt1.png		hurt2.png		hurt3_recover.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/Idle:
+frame_000.png	frame_001.png	frame_002.png	frame_003.png	frame_004.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/jump:
+jump up		jump_fall	jump+movement	somersault
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/jump/jump up:
+jump_up_01.png	jump_up_02.png	jump_up_03.png	jump_up_04.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/jump/jump_fall:
+jump_fall_01.png	jump_fall_02.png	jump_fall_03.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/jump/jump+movement:
+jump_up_01.png	jump_up_02.png	jump_up_04.png	jump_up_05.png	jump_up_06.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/jump/somersault:
+somersault_1.png	somersault_2.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/move_forward:
+example.jpeg		frame_03_intheair.png	frame_06_land.png
+frame_01_standing.png	frame_04_moving.png
+frame_02_liftoff.png	frame_05_fall.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/somersault:
+somersault_1.png	somersault_2.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/sprites/L-soul/wall_jump:
+wall_grab_01.png	wall_jump_02_jump.png
+wall_jump_01.png	wall_slide_01.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilemaps:
+cave_basement.tmj			miami_highway.tmj
+dark_forest.tmj				plains.tmj
+demonrealm.tmj				sewer
+desert.tmj				sewers_tile_3_floors_map.tmj
+forest.tmj				sewers_tile_map.tmj
+level_1_city_roofs.tmj			slug_1.tmj
+level_1_city_underground.tmj		space-bridge.tmj
+level_1_part_2.tmj			underground.tmj
+level1.tmj				v10_gunstar_heroes_spaceship.tmj
+level2.tmj
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilemaps/sewer:
+sewer_back.png	sewer_front.png	sewer_mid.png	sewer_tiles.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets:
+2_floor_levels
+caverns-files-web
+demonrealm.png
+Final Mission mothership hallway.png
+gemini_bg.png
+Gemini_Generated_Image_3c1die3c1die3c1d.png
+Gemini_Generated_Image_sunmzisunmzisunm.png
+generate_long_level_backgrounds_with_202605190839.jpeg
+gunstar-heroes
+GUNSTAR-HEROES.png
+HauntedForest
+Horror_pixel_art_tilemap_platformer_202606012359 (1).jpeg
+Horror_pixel_art_tilemap_platformer_202606012359.jpeg
+level2
+level3
+mars_back.png
+miami_highway
+MSlug3_UndegroundM1.png
+Neo Geo _ NGCD - Metal Slug 2 _ Metal Slug X - Stages - Mission 1 (X).png
+Neo Geo _ NGCD - Metal Slug 2 _ Metal Slug X - Stages - Mission 2-3.png
+Neo Geo _ NGCD - Metal Slug 4 - Backgrounds - Mission 4-6, 4-7.png
+Neo Geo _ NGCD - Metal Slug 4 - Backgrounds - Mission 6-1, 6-2 (Entrance).png
+Neo Geo _ NGCD - Metal Slug 5 - Backgrounds - Mission 5-0.png
+Pixel_art_tilemap_horror_platformer_202606012356 (1).jpeg
+Pixel_art_tilemap_horror_platformer_202606012356.jpeg
+Rocky Pass Files
+rocky_pass
+sewer
+sidescroll_levels
+tileset.png
+warped
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/2_floor_levels:
+cave+ruins.png
+frame_000 2.png
+frame_000.png
+frame_001.png
+frame_002.png
+generate_vertical_climb_long_level_202605190847.jpeg
+generate_vertical_climb_long_level_202605190848.jpeg
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/caverns-files-web:
+Caverns-preview.jpg	Caverns.psd
+Caverns-x1-preview.png	layers
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/caverns-files-web/layers:
+back-walls.png	background.png	tiles.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/gunstar-heroes:
+gunstar-heroes-assets_001.png	gunstar-heroes-assets_029.png
+gunstar-heroes-assets_002.png	gunstar-heroes-assets_030.png
+gunstar-heroes-assets_003.png	gunstar-heroes-assets_031.png
+gunstar-heroes-assets_004.png	gunstar-heroes-assets_032.png
+gunstar-heroes-assets_005.png	gunstar-heroes-assets_033.png
+gunstar-heroes-assets_006.png	gunstar-heroes-assets_034.png
+gunstar-heroes-assets_007.png	gunstar-heroes-assets_035.png
+gunstar-heroes-assets_008.png	gunstar-heroes-assets_036.png
+gunstar-heroes-assets_009.png	gunstar-heroes-assets_037.png
+gunstar-heroes-assets_010.png	gunstar-heroes-assets_038.png
+gunstar-heroes-assets_011.png	gunstar-heroes-assets_039.png
+gunstar-heroes-assets_012.png	gunstar-heroes-assets_040.png
+gunstar-heroes-assets_013.png	gunstar-heroes-assets_041.png
+gunstar-heroes-assets_014.png	gunstar-heroes-assets_042.png
+gunstar-heroes-assets_015.png	gunstar-heroes-assets_043.png
+gunstar-heroes-assets_016.png	gunstar-heroes-assets_044.png
+gunstar-heroes-assets_017.png	gunstar-heroes-assets_045.png
+gunstar-heroes-assets_018.png	gunstar-heroes-assets_046.png
+gunstar-heroes-assets_019.png	gunstar-heroes-assets_047.png
+gunstar-heroes-assets_020.png	gunstar-heroes-assets_048.png
+gunstar-heroes-assets_021.png	gunstar-heroes-assets_049.png
+gunstar-heroes-assets_022.png	gunstar-heroes-assets_050.png
+gunstar-heroes-assets_023.png	gunstar-heroes-assets_051.png
+gunstar-heroes-assets_024.png	gunstar-heroes-assets_052.png
+gunstar-heroes-assets_025.png	gunstar-heroes-assets_053.png
+gunstar-heroes-assets_026.png	gunstar-heroes-assets_054.png
+gunstar-heroes-assets_027.png	gunstar-heroes-assets_055.png
+gunstar-heroes-assets_028.png	gunstar-heroes-assets_056.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/HauntedForest:
+environment.aseprite	Layers
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/HauntedForest/Layers:
+back-tileset.png	props.png		water-tileset.png
+back.png		tileset-old.png		water.ase
+middle.png		tileset.png		water.gif
+Props			tree-2.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/HauntedForest/Layers/Props:
+pillars.png	tree-2.png	tree.png	woods.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/level2:
+floor.png		sheey.png		sprites_all (2).zip
+frame_000.png		sprites_all		sprites_all.zip
+frame_010.png		sprites_all (1).zip
+frame_053.png		sprites_all (2)
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/level2/sprites_all:
+frame_001.png	frame_013.png	frame_018.png	frame_035.png	frame_037.png
+frame_002.png	frame_015.png	frame_034.png	frame_036.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/level2/sprites_all (2):
+frame_001.png	frame_003.png	frame_006.png	frame_011.png
+frame_002.png	frame_004.png	frame_007.png	frame_013.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/level3:
+cave_parallax_layers.png	underground_cave_tileset.png
+parallax_background_layers.png	urban_gothic_tileset.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/miami_highway:
+miami_back.png		miami_highway.png	miami_sun.png
+miami_buildings.png	miami_palms.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/Rocky Pass Files:
+Aseprite	PNG		Preview
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/Rocky Pass Files/Aseprite:
+env.ase
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/Rocky Pass Files/PNG:
+back.png	middle.png	near.png	Props		tileset.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/Rocky Pass Files/PNG/Props:
+crystal-1.png	crystal-2.png	plant-1.png	plant-2.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/Rocky Pass Files/Preview:
+rocky-pass-big.png	rocky-pass.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/rocky_pass:
+back.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/sewer:
+sewer_back.png	sewer_front.png	sewer_mid.png	sewer_tiles.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/sidescroll_levels:
+desert.png	plains.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/tilesets/warped:
+77187.png			middleground.png
+77201.png			props.png
+77217.png			tilesets.png
+background.png			walls.png
+middleground-no-fungus.png
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/assets/world-modeling:
+
+/Users/nagavision/naga-sandbox/Games/Into_Darkness_Demo_Codex/src:
+asset_audit.json	game.js

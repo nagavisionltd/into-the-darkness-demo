@@ -1,0 +1,105 @@
+{
+  "_note": "Authoritative tileset key registry. Every key = ts.name in its TMJ. Last audited: 2026-06-09.",
+  "_rule": "Never invent asset paths. Never use keys that don't match their TMJ ts.name exactly.",
+  "roots": {
+    "sprites":  "assets/sprites/",
+    "audio":    "assets/audio/",
+    "tilemaps": "assets/tilemaps/",
+    "tilesets": "assets/tilesets/"
+  },
+  "level_sequence": ["city_roofs","city_part2","slug_1","dark_forest","demonrealm_map","space_bridge","gunstar_spaceship"],
+  "tileset_registry": {
+    "city_roofs": {
+      "tmj": "assets/tilemaps/level_1_city_roofs.tmj",
+      "tilesets": [
+        { "ts_name": "sewer_front",                    "file": "assets/tilesets/sewer/sewer_front.png" },
+        { "ts_name": "sewer_mid",                      "file": "assets/tilesets/sewer/sewer_mid.png" },
+        { "ts_name": "sewer_tiles",                    "file": "assets/tilesets/sewer/sewer_tiles.png" },
+        { "ts_name": "cave_parallax_layers",           "file": "assets/tilesets/level3/cave_parallax_layers.png" },
+        { "ts_name": "parallax_background_layers",     "file": "assets/tilesets/level3/parallax_background_layers.png" },
+        { "ts_name": "underground_cave_tileset",       "file": "assets/tilesets/level3/underground_cave_tileset.png" },
+        { "ts_name": "urban_gothic_tileset",           "file": "assets/tilesets/level3/urban_gothic_tileset.png" },
+        { "ts_name": "Gemini_Generated_Image_sunmzisunmzisunm", "file": "assets/tilesets/Gemini_Generated_Image_sunmzisunmzisunm.png" }
+      ]
+    },
+    "city_part2": {
+      "tmj": "assets/tilemaps/level_1_part_2.tmj",
+      "tilesets": [
+        { "ts_name": "sewer_front",                    "file": "assets/tilesets/sewer/sewer_front.png" },
+        { "ts_name": "sewer_mid",                      "file": "assets/tilesets/sewer/sewer_mid.png" },
+        { "ts_name": "sewer_tiles",                    "file": "assets/tilesets/sewer/sewer_tiles.png" },
+        { "ts_name": "cave_parallax_layers",           "file": "assets/tilesets/level3/cave_parallax_layers.png" },
+        { "ts_name": "parallax_background_layers",     "file": "assets/tilesets/level3/parallax_background_layers.png" },
+        { "ts_name": "underground_cave_tileset",       "file": "assets/tilesets/level3/underground_cave_tileset.png" },
+        { "ts_name": "urban_gothic_tileset",           "file": "assets/tilesets/level3/urban_gothic_tileset.png" },
+        { "ts_name": "Gemini_Generated_Image_sunmzisunmzisunm", "file": "assets/tilesets/Gemini_Generated_Image_sunmzisunmzisunm.png" },
+        { "ts_name": "Pixel_art_tilemap_horror_platformer_202606012356", "file": "assets/tilesets/Pixel_art_tilemap_horror_platformer_202606012356.jpeg" }
+      ]
+    },
+    "city_underground": {
+      "tmj": "assets/tilemaps/level_1_city_underground.tmj",
+      "note": "NOT in active LEVEL_SEQUENCE but loaded as fallback",
+      "tilesets": [
+        { "ts_name": "sewer_back",  "file": "assets/tilesets/sewer/sewer_back.png" },
+        { "ts_name": "sewer_front", "file": "assets/tilesets/sewer/sewer_front.png" },
+        { "ts_name": "sewer_mid",   "file": "assets/tilesets/sewer/sewer_mid.png" },
+        { "ts_name": "sewer_tiles", "file": "assets/tilesets/sewer/sewer_tiles.png" },
+        { "ts_name": "background",  "file": "assets/tilesets/caverns-files-web/layers/background.png" },
+        { "ts_name": "back-walls",  "file": "assets/tilesets/caverns-files-web/layers/back-walls.png" },
+        { "ts_name": "tiles",       "file": "assets/tilesets/caverns-files-web/layers/tiles.png" },
+        { "ts_name": "frame_000",   "file": "assets/tilesets/level2/frame_000.png" }
+      ]
+    },
+    "slug_1": {
+      "tmj": "assets/tilemaps/slug_1.tmj",
+      "tilesets": [
+        { "ts_name": "MSlug3_UndegroundM1", "file": "assets/tilesets/MSlug3_UndegroundM1.png" },
+        { "ts_name": "Neo Geo _ NGCD - Metal Slug 2 _ Metal Slug X - Stages - Mission 1 (X)", "file": "assets/tilesets/Neo Geo _ NGCD - Metal Slug 2 _ Metal Slug X - Stages - Mission 1 (X).png" }
+      ]
+    },
+    "dark_forest": {
+      "tmj": "assets/tilemaps/dark_forest.tmj",
+      "tilesets": [
+        { "ts_name": "back",          "file": "assets/tilesets/HauntedForest/Layers/back.png" },
+        { "ts_name": "middle",        "file": "assets/tilesets/HauntedForest/Layers/middle.png" },
+        { "ts_name": "props",         "file": "assets/tilesets/HauntedForest/Layers/props.png" },
+        { "ts_name": "tileset-old",   "file": "assets/tilesets/HauntedForest/Layers/tileset-old.png" },
+        { "ts_name": "tree-2",        "file": "assets/tilesets/HauntedForest/Layers/tree-2.png" },
+        { "ts_name": "water-tileset", "file": "assets/tilesets/HauntedForest/Layers/water-tileset.png" },
+        { "ts_name": "tileset",       "file": "assets/tilesets/HauntedForest/Layers/tileset.png" },
+        { "ts_name": "Neo Geo _ NGCD - Metal Slug 2 _ Metal Slug X - Stages - Mission 1 (X)", "file": "assets/tilesets/Neo Geo _ NGCD - Metal Slug 2 _ Metal Slug X - Stages - Mission 1 (X).png" }
+      ]
+    },
+    "demonrealm_map": {
+      "tmj": "assets/tilemaps/demonrealm.tmj",
+      "tilesets": [
+        { "ts_name": "frame_000",  "file": "assets/tilesets/level2/frame_000.png" },
+        { "ts_name": "frame_053",  "file": "assets/tilesets/level2/frame_053.png" },
+        { "ts_name": "sheey",      "file": "assets/tilesets/level2/sheey.png" },
+        { "ts_name": "demonrealm", "file": "assets/tilesets/demonrealm.png" },
+        { "ts_name": "Gemini_Generated_Image_3c1die3c1die3c1d", "file": "assets/tilesets/Gemini_Generated_Image_3c1die3c1die3c1d.png" }
+      ]
+    },
+    "gunstar_spaceship": {
+      "tmj": "assets/tilemaps/v10_gunstar_heroes_spaceship.tmj",
+      "note": "Uses generic ts.names (back, middle, near, tileset, props, walls) — conflicts with dark_forest. dark_forest loads last so it wins those keys.",
+      "tilesets": [
+        { "ts_name": "GUNSTAR-HEROES",           "file": "assets/tilesets/GUNSTAR-HEROES.png" },
+        { "ts_name": "middleground-no-fungus",   "file": "assets/tilesets/warped/middleground-no-fungus.png" },
+        { "ts_name": "middleground",             "file": "assets/tilesets/warped/middleground.png" },
+        { "ts_name": "props",                    "file": "assets/tilesets/warped/props.png" },
+        { "ts_name": "tilesets",                 "file": "assets/tilesets/warped/tilesets.png" },
+        { "ts_name": "walls",                    "file": "assets/tilesets/warped/walls.png" },
+        { "ts_name": "back",                     "file": "assets/tilesets/rocky_pass/back.png" },
+        { "ts_name": "middle",                   "file": "assets/tilesets/rocky_pass/middle.png" },
+        { "ts_name": "near",                     "file": "assets/tilesets/rocky_pass/near.png" },
+        { "ts_name": "tileset",                  "file": "assets/tilesets/rocky_pass/tileset.png" }
+      ]
+    }
+  },
+  "player": { "root": "assets/sprites/L-soul/" },
+  "enemies": { "root": "assets/sprites/Enemies/" },
+  "known_issues": [
+    "gunstar_spaceship and dark_forest share generic ts.names (back, middle, props, tileset, walls). Since both cannot be active simultaneously, dark_forest tilesets are loaded last in BootScene.preload() so they win those keys. If gunstar level is ever played after dark_forest in the same session, it will use HauntedForest textures for those layers. FIX: implement per-level lazy loading in LevelOneScene."
+  ]
+}

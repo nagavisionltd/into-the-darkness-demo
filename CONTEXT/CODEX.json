@@ -1,0 +1,24 @@
+{
+  "project": {
+    "name": "Into Darkness Demo Codex",
+    "engine": "Phaser 3",
+    "entryHtml": "index.html",
+    "mainScript": "src/game.js",
+    "devServer": "http://localhost:5173"
+  },
+  "rules": [
+    "Do not rewrite movement system.",
+    "Do not rewrite combat system.",
+    "Prefer extending existing systems.",
+    "Preserve gameplay feel.",
+    "Read project_status.json before making gameplay changes.",
+    "Read game_asset_paths.json before referencing assets."
+  ],
+  "important_files": [
+    "game_asset_paths.json",
+    "project_status.json",
+    "asset_audit.json",
+    "audio_manifest.json",
+    "l-soul-animations.json"
+  ]
+}

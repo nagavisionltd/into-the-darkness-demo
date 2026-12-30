@@ -1,0 +1,53 @@
+{
+ "music": {
+  "title_screen": "assets/audio/music/Original_Sountrack/IntoDarkness_ThemeSong_Moonlit_Gate.mp3",
+  "levels": {
+   "level_1": "assets/audio/music/Original_Sountrack/Levels/Level1_Dark_City.ogg",
+   "level_2": "assets/audio/music/Original_Sountrack/Levels/Level2_DarkForgottenRuins.mp3",
+   "level_3": "assets/audio/music/Original_Sountrack/Levels/Level3_DarkNeonShadows.mp3"
+  },
+  "boss": "assets/audio/music/Original_Sountrack/Boss_Theme_Music.ogg",
+  "cutscenes": {
+   "opening": "assets/audio/music/Original_Sountrack/Story_Cutscenes/Nebula_Overture.mp3",
+   "dark_atmospheric": "assets/audio/music/Original_Sountrack/Story_Cutscenes/Echoes_in_the_Obsidian_Hall.mp3",
+   "action": "assets/audio/music/Original_Sountrack/Story_Cutscenes/Epic Ai Music by Soul.mp3",
+   "ending": "assets/audio/music/Original_Sountrack/Story_Cutscenes/HappyEndingTheme.mp3"
+  }
+ },
+ "sfx": {
+  "movement": {
+   "jump": { "file": "assets/audio/sfx/jump.ogg", "status": "ready" },
+   "double_jump": { "file": "assets/audio/sfx/double_jump.ogg", "status": "ready" },
+   "land_normal": { "file": "assets/audio/sfx/JumpLand.ogg", "status": "ready" },
+   "land_heavy": { "file": "assets/audio/sfx/snd_landing.ogg", "status": "ready" },
+   "dash": { "file": "assets/audio/sfx/Dash.wav", "status": "ready" },
+   "flash_step": { "file": "assets/audio/sfx/Dash.wav", "status": "ready", "note": "reuse Dash.wav at volume 0.35" },
+   "footstep": { "file": "assets/audio/sfx/snd_step2.ogg", "status": "ready" },
+   "wall_slide": { "file": "assets/audio/sfx/JumpLand.ogg", "status": "placeholder_wired", "note": "Temporary friction scrape. Volume capped at 0.2" },
+   "hover": { "file": "assets/audio/sfx/Dash.wav", "status": "placeholder_wired", "note": "Temporary ambient hum. Volume capped at 0.15" }
+  },
+  "combat": {
+   "combo_hits_1_8": { "file": "assets/audio/sfx/JumpLand.ogg", "status": "placeholder_wired", "note": "Temporary impact. Volume capped at 0.3" },
+   "combo_hit_9_finisher": { "file": "assets/audio/sfx/BlastHit.ogg", "status": "placeholder_wired", "note": "Temporary heavy impact. Volume capped at 0.4" },
+   "blast_fire": { "file": "assets/audio/sfx/EnemyShot.ogg", "status": "ready", "note": "placeholder — replace with dedicated SFX later" },
+   "blast_hit_impact": { "file": "assets/audio/sfx/BlastHit.ogg", "status": "ready" },
+   "ice_wave_slam": { "file": "assets/audio/sfx/BlastHit.ogg", "status": "placeholder_wired", "note": "Temporary ice shatter. Volume capped at 0.4" },
+   "charge_buildup": { "file": "assets/audio/sfx/Dash.wav", "status": "placeholder_wired", "note": "Temporary energy hum loop. Volume capped at 0.2" },
+   "charge_release": { "file": "assets/audio/sfx/EnemyShot.ogg", "status": "placeholder_wired", "note": "Temporary beam fire. Volume capped at 0.45" },
+   "guard_block": { "file": "assets/audio/sfx/JumpLand.ogg", "status": "placeholder_wired", "note": "Temporary shield thud. Volume capped at 0.3" },
+   "super_special": { "file": "assets/audio/sfx/BlastHit.ogg", "status": "placeholder_wired", "note": "Temporary freeze/shatter. Volume capped at 0.45" }
+  },
+  "damage": {
+   "player_hurt": { "file": "assets/audio/sfx/PlayerHurt.ogg", "status": "ready" },
+   "enemy_death": { "file": "assets/audio/sfx/EnemyDeath.ogg", "status": "ready" },
+   "boss_death": { "file": "assets/audio/sfx/BossDeath.ogg", "status": "ready" },
+   "boss_intro": { "file": "assets/audio/sfx/BossIntro.ogg", "status": "ready" },
+   "danger_warning": { "file": "assets/audio/sfx/DangerWarning.ogg", "status": "ready" }
+  },
+  "ui_world": {
+   "door_switch": { "file": "assets/audio/sfx/door_switch.wav", "status": "ready" },
+   "ui_select": { "file": "assets/audio/sfx/select.ogg", "status": "ready" },
+   "game_over": { "file": "assets/audio/sfx/GameOver.ogg", "status": "ready" }
+  }
+ }
+}

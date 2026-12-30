@@ -1,0 +1,20 @@
+{
+  "purpose": "Authoritative asset path registry",
+  "ai_rules": [
+    "Never invent asset paths.",
+    "Use only registered paths.",
+    "Inspect folders when specific assets are needed."
+  ],
+  "roots": {
+    "sprites": "assets/sprites/",
+    "audio": "assets/audio/",
+    "tilemaps": "assets/tilemaps/",
+    "tilesets": "assets/tilesets/"
+  },
+  "player": {
+    "root": "assets/sprites/L-soul/"
+  },
+  "enemies": {
+    "root": "assets/sprites/Enemies/"
+  }
+}

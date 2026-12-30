@@ -1,0 +1,33 @@
+{
+ "implemented": [
+  "movement",
+  "triple_jump",
+  "wall_jump",
+  "dash",
+  "flash_step",
+  "flight",
+  "guard",
+  "combo_system",
+  "energy_projectiles",
+  "tilemap_loading",
+  "asset_path_verification",
+  "audio_integration",
+  "tileset_dimension_runtime_fix",
+  "tilemap_path_normalization",
+  "tilemap_layer_depth_fix",
+  "background_naming_collision_fix",
+  "backdrop_isolation_and_strict_auto_mapping"
+ ],
+ "partial": [
+  "enemy_variation",
+  "boss_phases",
+  "combat_balancing",
+  "sfx_asset_creation"
+ ],
+ "planned": [
+  "save_system",
+  "story_mode",
+  "upgrade_system",
+  "achievements"
+ ]
+}

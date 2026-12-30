@@ -1,0 +1,354 @@
+{
+  "idle": [
+    {
+      "file": "idle_0.png",
+      "w": 370,
+      "h": 676
+    },
+    {
+      "file": "idle_1.png",
+      "w": 375,
+      "h": 683
+    },
+    {
+      "file": "idle_2.png",
+      "w": 369,
+      "h": 688
+    },
+    {
+      "file": "idle_3.png",
+      "w": 369,
+      "h": 672
+    },
+    {
+      "file": "idle_4.png",
+      "w": 375,
+      "h": 641
+    },
+    {
+      "file": "idle_5.png",
+      "w": 371,
+      "h": 679
+    }
+  ],
+  "jump": [
+    {
+      "file": "jump_0.png",
+      "w": 426,
+      "h": 548
+    },
+    {
+      "file": "jump_1.png",
+      "w": 501,
+      "h": 685
+    },
+    {
+      "file": "jump_2.png",
+      "w": 382,
+      "h": 664
+    },
+    {
+      "file": "jump_3.png",
+      "w": 348,
+      "h": 551
+    },
+    {
+      "file": "jump_4.png",
+      "w": 534,
+      "h": 624
+    },
+    {
+      "file": "jump_5.png",
+      "w": 436,
+      "h": 576
+    }
+  ],
+  "guard": [
+    {
+      "file": "guard_0.png",
+      "w": 372,
+      "h": 670
+    },
+    {
+      "file": "guard_1.png",
+      "w": 368,
+      "h": 687
+    },
+    {
+      "file": "guard_2.png",
+      "w": 362,
+      "h": 702
+    },
+    {
+      "file": "guard_3.png",
+      "w": 373,
+      "h": 658
+    },
+    {
+      "file": "guard_4.png",
+      "w": 389,
+      "h": 598
+    },
+    {
+      "file": "guard_5.png",
+      "w": 372,
+      "h": 663
+    }
+  ],
+  "walk": [
+    {
+      "file": "walk_0.png",
+      "w": 542,
+      "h": 1092
+    },
+    {
+      "file": "walk_1.png",
+      "w": 316,
+      "h": 1056
+    },
+    {
+      "file": "walk_2.png",
+      "w": 375,
+      "h": 1119
+    },
+    {
+      "file": "walk_3.png",
+      "w": 533,
+      "h": 1090
+    },
+    {
+      "file": "walk_4.png",
+      "w": 394,
+      "h": 1063
+    },
+    {
+      "file": "walk_5.png",
+      "w": 391,
+      "h": 1119
+    }
+  ],
+  "dash": [
+    {
+      "file": "dash_0.png",
+      "w": 582,
+      "h": 616
+    },
+    {
+      "file": "dash_1.png",
+      "w": 802,
+      "h": 567
+    },
+    {
+      "file": "dash_2.png",
+      "w": 707,
+      "h": 612
+    },
+    {
+      "file": "dash_3.png",
+      "w": 637,
+      "h": 570
+    }
+  ],
+  "punch": [
+    {
+      "file": "punch_0.png",
+      "w": 438,
+      "h": 672
+    },
+    {
+      "file": "punch_1.png",
+      "w": 609,
+      "h": 670
+    },
+    {
+      "file": "punch_2.png",
+      "w": 435,
+      "h": 672
+    },
+    {
+      "file": "punch_3.png",
+      "w": 607,
+      "h": 667
+    },
+    {
+      "file": "punch_4.png",
+      "w": 466,
+      "h": 666
+    },
+    {
+      "file": "punch_5.png",
+      "w": 633,
+      "h": 668
+    }
+  ],
+  "combo": [
+    {
+      "file": "combo_0.png",
+      "w": 389,
+      "h": 649
+    },
+    {
+      "file": "combo_1.png",
+      "w": 518,
+      "h": 651
+    },
+    {
+      "file": "combo_2.png",
+      "w": 416,
+      "h": 588
+    },
+    {
+      "file": "combo_3.png",
+      "w": 501,
+      "h": 587
+    },
+    {
+      "file": "combo_4.png",
+      "w": 412,
+      "h": 626
+    },
+    {
+      "file": "combo_5.png",
+      "w": 384,
+      "h": 691
+    },
+    {
+      "file": "combo_6.png",
+      "w": 440,
+      "h": 680
+    },
+    {
+      "file": "combo_7.png",
+      "w": 528,
+      "h": 628
+    }
+  ],
+  "sweep": [
+    {
+      "file": "sweep_0.png",
+      "w": 626,
+      "h": 441
+    },
+    {
+      "file": "sweep_1.png",
+      "w": 706,
+      "h": 435
+    },
+    {
+      "file": "sweep_2.png",
+      "w": 382,
+      "h": 659
+    },
+    {
+      "file": "sweep_3.png",
+      "w": 704,
+      "h": 523
+    },
+    {
+      "file": "sweep_4.png",
+      "w": 499,
+      "h": 622
+    },
+    {
+      "file": "sweep_5.png",
+      "w": 781,
+      "h": 492
+    }
+  ],
+  "kick": [
+    {
+      "file": "kick_0.png",
+      "w": 549,
+      "h": 658
+    },
+    {
+      "file": "kick_1.png",
+      "w": 372,
+      "h": 664
+    },
+    {
+      "file": "kick_2.png",
+      "w": 619,
+      "h": 644
+    },
+    {
+      "file": "kick_3.png",
+      "w": 410,
+      "h": 662
+    },
+    {
+      "file": "kick_4.png",
+      "w": 616,
+      "h": 629
+    },
+    {
+      "file": "kick_5.png",
+      "w": 427,
+      "h": 628
+    }
+  ],
+  "power": [
+    {
+      "file": "power_0.png",
+      "w": 545,
+      "h": 632
+    },
+    {
+      "file": "power_1.png",
+      "w": 849,
+      "h": 645
+    },
+    {
+      "file": "power_2.png",
+      "w": 684,
+      "h": 639
+    },
+    {
+      "file": "power_3.png",
+      "w": 511,
+      "h": 593
+    },
+    {
+      "file": "power_4.png",
+      "w": 468,
+      "h": 735
+    },
+    {
+      "file": "power_5.png",
+      "w": 667,
+      "h": 483
+    }
+  ],
+  "blast": [
+    {
+      "file": "blast_0.png",
+      "w": 505,
+      "h": 599
+    },
+    {
+      "file": "blast_1.png",
+      "w": 843,
+      "h": 618
+    },
+    {
+      "file": "blast_2.png",
+      "w": 770,
+      "h": 639
+    },
+    {
+      "file": "blast_3.png",
+      "w": 492,
+      "h": 660
+    },
+    {
+      "file": "blast_4.png",
+      "w": 640,
+      "h": 606
+    },
+    {
+      "file": "blast_5.png",
+      "w": 601,
+      "h": 593
+    }
+  ]
+}

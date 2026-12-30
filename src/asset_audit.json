@@ -1,0 +1,54 @@
+{
+  "project": "Into Darkness Demo Codex",
+  "root": "naga-sandbox/Games/Into_Darkness_Demo_Codex",
+  "level_sequence": [
+    "city_roofs",
+    "city_part2",
+    "slug_1",
+    "dark_forest",
+    "demonrealm_map",
+    "space_bridge",
+    "gunstar_spaceship"
+  ],
+  "mappings": {
+    "city_roofs": {
+      "tmj": "assets/tilemaps/level_1_city_roofs.tmj",
+      "required_tilesets": [
+        { "name": "sewer_front", "key": "tiles_front" },
+        { "name": "sewer_mid", "key": "tiles_mid" },
+        { "name": "sewer_tiles", "key": "tiles_main" },
+        { "name": "cave_parallax_layers", "key": "roofs_cave_parallax" },
+        { "name": "parallax_background_layers", "key": "roofs_parallax_bg" },
+        { "name": "underground_cave_tileset", "key": "roofs_cave_tiles" },
+        { "name": "urban_gothic_tileset", "key": "roofs_urban_tiles" },
+        { "name": "Gemini_Generated_Image_sunmzisunmzisunm", "key": "roofs_gemini_bg" }
+      ]
+    },
+    "city_part2": {
+      "tmj": "assets/tilemaps/level_1_part_2.tmj",
+      "required_tilesets": [
+        { "name": "sewer_front", "key": "tiles_front" },
+        { "name": "sewer_mid", "key": "tiles_mid" },
+        { "name": "sewer_tiles", "key": "tiles_main" },
+        { "name": "cave_parallax_layers", "key": "roofs_cave_parallax" },
+        { "name": "parallax_background_layers", "key": "roofs_parallax_bg" },
+        { "name": "underground_cave_tileset", "key": "roofs_cave_tiles" },
+        { "name": "urban_gothic_tileset", "key": "roofs_urban_tiles" },
+        { "name": "Gemini_Generated_Image_sunmzisunmzisunm", "key": "roofs_gemini_bg" },
+        { "name": "Pixel_art_tilemap_horror_platformer_202606012356", "key": "horror_tiles" }
+      ]
+    }
+  },
+  "asset_paths": {
+    "tiles_back": "assets/tilemaps/sewer/sewer_back.png",
+    "tiles_front": "assets/tilemaps/sewer/sewer_front.png",
+    "tiles_mid": "assets/tilemaps/sewer/sewer_mid.png",
+    "tiles_main": "assets/tilemaps/sewer/sewer_tiles.png",
+    "roofs_cave_parallax": "assets/tilesets/level3/cave_parallax_layers.png",
+    "roofs_parallax_bg": "assets/tilesets/level3/parallax_background_layers.png",
+    "roofs_cave_tiles": "assets/tilesets/level3/underground_cave_tileset.png",
+    "roofs_urban_tiles": "assets/tilesets/level3/urban_gothic_tileset.png",
+    "roofs_gemini_bg": "assets/tilesets/Gemini_Generated_Image_sunmzisunmzisunm.png",
+    "horror_tiles": "assets/tilesets/Pixel_art_tilemap_horror_platformer_202606012356.jpeg"
+  }
+}

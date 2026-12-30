@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>Asset Test</h1>
+    <div id="results"></div>
+    <script>
+        const assets = [
+            'assets/tilesets/demonrealm.png',
+            'assets/tilesets/gemini_bg.png',
+            'assets/tilesets/Gemini_Generated_Image_sunmzisunmzisunm.png'
+        ];
+        const results = document.getElementById('results');
+        assets.forEach(path => {
+            const img = new Image();
+            img.onload = () => { results.innerHTML += '<p style="color:green">SUCCESS: ' + path + '</p>'; };
+            img.onerror = () => { results.innerHTML += '<p style="color:red">FAILED: ' + path + '</p>'; };
+            img.src = path;
+        });
+    </script>
+</body>
+</html>
